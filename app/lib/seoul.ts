@@ -52,7 +52,7 @@ export function parseCityData(name: string, category: Category, json: any): Plac
   });
 
   let best: Forecast | null = null;
-  for (const f of forecasts) {
+  for (const f of forecasts.slice(0, 4)) {
     const hour = Number(f.time.slice(11, 13));
     if (hour >= 8 && hour <= 23) {
       if (best === null || f.score > best.score) best = f;
