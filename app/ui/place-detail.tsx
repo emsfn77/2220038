@@ -79,7 +79,7 @@ export default async function PlaceDetail({
         </div>
 
         <div className="rounded-xl border border-gray-200 bg-white p-4">
-          <p className="text-xs text-gray-500">가장 여유로운 시간 (예측)</p>
+          <p className="text-xs text-gray-500">앞으로 4시간 중 가장 여유로운 시간</p>
           {place.best ? (
             <>
               <p className="mt-1 text-lg font-semibold">{place.best.time.slice(11, 16)}</p>
