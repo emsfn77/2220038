@@ -53,7 +53,10 @@ export function parseCityData(name: string, category: Category, json: any): Plac
 
   let best: Forecast | null = null;
   for (const f of forecasts) {
-    if (best === null || f.score > best.score) best = f;
+    const hour = Number(f.time.slice(11, 13));
+    if (hour >= 8 && hour <= 23) {
+      if (best === null || f.score > best.score) best = f;
+    }
   }
 
   const ages: AgeRate[] = AGE_KEYS.filter(([key]) => live[key] !== undefined).map(
