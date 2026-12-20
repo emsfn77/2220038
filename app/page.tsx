@@ -12,7 +12,7 @@ export default function Page(props: {
     <div>
       <h1 className="text-2xl font-bold">서울, 지금 어디가 한적할까?</h1>
       <p className="mt-1 mb-4 text-sm text-gray-600">
-        서울 실시간 도시데이터로 장소별 여유 점수를 매기고, 오늘 가장 여유로운 시간을 알려
+        서울 실시간 도시데이터로 장소별 여유 점수를 매기고, 앞으로 4시간 중 가장 여유로운 시간을 알려
         드려요.
       </p>
 
