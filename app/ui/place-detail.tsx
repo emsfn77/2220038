@@ -88,7 +88,7 @@ export default async function PlaceDetail({
               </p>
             </>
           ) : (
-            <p className="mt-1 text-sm text-gray-500">예측 데이터 없음</p>
+            <p className="mt-1 text-sm text-gray-500">추천할 시간이 없어요 (운영 시간 08~23시 기준)</p>
           )}
         </div>
       </div>
@@ -103,7 +103,7 @@ export default async function PlaceDetail({
           <h2 className="mb-3 font-semibold">앞으로의 시간대별 예측 인구</h2>
           <ForecastChart forecasts={place.forecasts} bestTime={place.best?.time ?? null} />
           <p className="mt-3 text-xs text-gray-500">
-            막대 높이 = 예측 평균 인구, 색 = 혼잡 단계, 초록 테두리 = 가장 여유로운 시간
+            막대 높이 = 예측 평균 인구, 색 = 혼잡 단계, 초록 테두리 = 앞으로 4시간 중 가장 여유로운 시간
           </p>
 
           <table className="mt-4 w-full text-left text-sm">
