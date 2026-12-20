@@ -88,7 +88,7 @@ export default function PlaceBoard({ places }: { places: PlaceData[] }) {
               <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-gray-600">
                 {p.best && (
                   <span>
-                    가장 여유로운 시간 <b>{p.best.time.slice(11, 16)}</b>
+                    4시간 중 가장 여유로운 시간 <b>{p.best.time.slice(11, 16)}</b>
                   </span>
                 )}
                 {p.road && (
